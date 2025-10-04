@@ -106,10 +106,10 @@ body {
 
 /* responsive screen for tablet and small screen */
 
-@media (max-width: 900px) {
+@media (max-width: 1000px) {
   .container {
     width: 90%;
-    height: 85%;
+    height: 100%;
   }
 
   .hearder {
