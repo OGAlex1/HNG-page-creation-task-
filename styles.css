@@ -1,0 +1,212 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  height: 100vh;
+  font-family: Arial, sans-serif;
+  background-color: #fafafb;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.container {
+  width: 40%;
+  height: 85%;
+  box-shadow: 0 0 5px #00000048;
+  border-radius: 30px;
+  background-color: #fff;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 30px;
+}
+
+.hearder {
+  position: relative;
+
+  background-color: #b225ef;
+  border-top-right-radius: 30px;
+  border-top-left-radius: 30px;
+
+  height: 40%;
+  width: 100%;
+}
+
+.hearder h2 {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+
+  font-size: 2.45rem;
+  font-weight: 700;
+
+  margin-left: 50px;
+}
+
+.hearder span {
+  font-size: 2rem;
+  font-weight: bold;
+
+  display: block;
+  text-align: center;
+}
+
+.hearder img {
+  width: 20%;
+  height: 85%;
+  margin-left: 10px;
+
+  position: absolute;
+  top: 50%;
+  left: 0;
+  transform: translateY(-50%);
+}
+
+.days {
+  border: 2px #b225ef solid;
+  border-width: 0.15rem;
+  border-radius: 15px;
+  height: 33%;
+  width: 38%;
+  text-align: center;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+
+  margin-top: 70px;
+}
+
+.days p {
+  font-size: 1.5rem;
+}
+
+.week {
+  margin-bottom: 30px;
+}
+
+.github {
+  margin-top: 50px;
+  font-size: 1.1rem;
+}
+
+.github p a {
+  color: #614943;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+/* responsive screen for tablet and small screen */
+
+@media (max-width: 900px) {
+  .container {
+    width: 90%;
+    height: 85%;
+  }
+
+  .hearder {
+    height: 35%;
+  }
+  .hearder img {
+    height: 90%;
+    width: 18%;
+  }
+
+  .hearder h2 {
+    font-size: 2.5rem;
+    margin-left: 40px;
+  }
+
+  .hearder h2 span {
+    font-size: 2rem;
+  }
+}
+
+@media (max-width: 750px) {
+  .container {
+    width: 80%;
+    height: 70%;
+    margin-top: 150px;
+  }
+
+  .hearder {
+    height: 25%;
+  }
+
+  .hearder img {
+    width: 25%;
+    height: 90%;
+  }
+
+  .hearder h2 {
+    font-size: 1.2rem;
+    font-weight: 700;
+  }
+
+  .hearder h2 span {
+    font-size: 1rem;
+  }
+
+  .days {
+    height: 35%;
+    width: 60%;
+  }
+
+  .days p {
+    font-size: 1.4rem;
+  }
+
+  .github p {
+    font-size: 1.2rem;
+    margin-top: 60px;
+  }
+}
+
+@media (max-width: 360px) {
+  .container {
+    width: 80%;
+    height: 65%;
+    margin-top: 100px;
+  }
+
+  .hearder {
+    height: 22%;
+  }
+
+  .hearder img {
+    width: 22%;
+    height: 90%;
+  }
+
+  .hearder h2 {
+    font-size: 1.1rem;
+    font-weight: 700;
+    margin-left: 30px;
+  }
+
+  .hearder h2 span {
+    font-size: 0.9rem;
+  }
+
+  .days {
+    height: 40%;
+    width: 65%;
+  }
+
+  .days p {
+    font-size: 1.2rem;
+  }
+
+  .github p {
+    font-size: 1rem;
+    margin-top: 20px;
+  }
+}
